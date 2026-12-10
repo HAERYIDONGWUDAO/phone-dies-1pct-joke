@@ -13,4 +13,6 @@ def main():
         Path("entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
 if __name__ == "__main__":
+    assert "\n" not in ENTRY.strip() and len(ENTRY) <= 199
+    assert "1%" in ENTRY
     main()
